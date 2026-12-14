@@ -2254,7 +2254,7 @@
 "vendor":"cisco"
 },
 "cisco-nxosv9k":{
-"boot_timeout_sec":600,
+"boot_timeout_sec":1000,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
@@ -5693,7 +5693,7 @@
 "vendor":"vmware"
 },
 "nxosv9k":{
-"boot_timeout_sec":600,
+"boot_timeout_sec":1000,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
