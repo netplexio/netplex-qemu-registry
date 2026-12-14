@@ -246,6 +246,7 @@
 "cisco-nxosv9k": {
 "reasons": {
 "boot_timeout_sec": "Measured in netplex on 14 Dec 2026: Nexus 9000v 10.5(2)F (4 CPUs, 10 GB RAM) first answered its console about 950 s after start (System ready at about 820 s, start-up config copied at about 950 s). 600 s ran out before it was ready; 1000 s covers the measured boot.",
+"cpu": "4 CPUs instead of the common EVE-NG setting of 2. Measured in netplex on 14 Dec 2026 with three Nexus 9000v side by side: with 4 CPUs the switch ports were ready after 891 s, with 2 CPUs after 1300 to 1305 s.",
 "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
 "emulator": "Same as the common EVE-NG/GNS3 setting for this device. It boots by UEFI in netplex (see the NIC note).",
 "nic": "Set after booting and testing this device in netplex."
