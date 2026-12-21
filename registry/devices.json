@@ -3133,7 +3133,7 @@
 "boot_timeout_sec":420,
 "console":"telnet",
 "console_init":"\r\n",
-"cpu":1,
+"cpu":2,
 "cpu_model":"host",
 "default_ram_mb":4096,
 "description":"F5 BIG-IP LTM VE ADC. No netplex-held image yet - hardware defaults only (kvm required), NOT live-boot-verified.",

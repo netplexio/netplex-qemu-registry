@@ -2,12 +2,14 @@
  "key": "f5-bigip",
  "source": "netplex-tested",
  "tested": "Settings follow the common EVE-NG/GNS3 setup for this device and were checked in netplex.",
- "reasons": {},
+ "reasons": {
+  "cpu": "2 vCPUs: the common EVE-NG template for this device sets 2, and F5 states 2 vCPUs as the minimum for BIG-IP Virtual Edition. Set from those two sources; this device is not booted live in netplex yet."
+ },
  "settings": {
   "boot_timeout_sec": 420,
   "console": "telnet",
   "console_init": "\r\n",
-  "cpu": 1,
+  "cpu": 2,
   "cpu_model": "host",
   "default_ram_mb": 4096,
   "description": "F5 BIG-IP LTM VE ADC. No netplex-held image yet - hardware defaults only (kvm required), NOT live-boot-verified.",

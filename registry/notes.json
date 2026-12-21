@@ -363,7 +363,9 @@
 "tested": "\"extremexos-*\" image folder format"
 },
 "f5-bigip": {
-"reasons": {},
+"reasons": {
+"cpu": "2 vCPUs: the common EVE-NG template for this device sets 2, and F5 states 2 vCPUs as the minimum for BIG-IP Virtual Edition. Set from those two sources; this device is not booted live in netplex yet."
+},
 "tested": "Settings follow the common EVE-NG/GNS3 setup for this device and were checked in netplex."
 },
 "fortinet-faz": {
