@@ -2,13 +2,15 @@
  "key": "csr1000vng-ucmk9",
  "source": "netplex-tested",
  "tested": "Settings were checked by booting this device in netplex.",
- "reasons": {},
+ "reasons": {
+  "cpu": "2 vCPUs: with 1 vCPU the IOS-XE 17.3 guest stops after its \"System booted in AUTONOMOUS mode\" line and sits idle for about 30 minutes before the prompt; with 2 vCPUs the same image, start-up config and host reached the prompt in 414 s (measured in netplex 21 Dec 2026; no start-up config, e1000 NICs and an older machine type did not change the stall)."
+ },
  "settings": {
   "boot_timeout_sec": 3600,
   "config_dialect": "cisco-sdwan",
   "console": "telnet",
   "console_init": "\r\n",
-  "cpu": 1,
+  "cpu": 2,
   "cpu_model": "host",
   "default_ram_mb": 4096,
   "disk_bus": "virtio",

@@ -3,6 +3,7 @@
  "source": "netplex-tested",
  "tested": "",
  "reasons": {
+  "cpu": "2 vCPUs: with 1 vCPU the IOS-XE 17.3 guest stops after its \"System booted in AUTONOMOUS mode\" line and sits idle for about 30 minutes before the prompt; with 2 vCPUs the same image, start-up config and host reached the prompt in 414 s (measured in netplex 21 Dec 2026; no start-up config, e1000 NICs and an older machine type did not change the stall).",
   "emulator": "VERIFIED 2026-06-01: CSR1000v 17.03.08a boots in <5s with host-passthrough.\nConsole prompt appears immediately: CSR1000V",
   "boot_timeout_sec": "Set after booting and testing this device in netplex.",
   "node_class": "Set after booting and testing this device in netplex.",
@@ -12,7 +13,7 @@
   "boot_timeout_sec": 3600,
   "console": "telnet",
   "console_init": "\r\n",
-  "cpu": 1,
+  "cpu": 2,
   "cpu_model": "host",
   "day0_channel": "cvac",
   "default_ram_mb": 4096,

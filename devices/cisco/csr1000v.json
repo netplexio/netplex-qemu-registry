@@ -3,6 +3,7 @@
  "source": "netplex-tested",
  "tested": "\"csr1000v-*\" and \"csr1000vng-*\" image folders both map here",
  "reasons": {
+  "cpu": "2 vCPUs: with 1 vCPU the IOS-XE 17.3 guest stops after its \"System booted in AUTONOMOUS mode\" line and sits idle for about 30 minutes before the prompt; with 2 vCPUs the same image, start-up config and host reached the prompt in 414 s (measured in netplex 21 Dec 2026; no start-up config, e1000 NICs and an older machine type did not change the stall).",
   "vendor": "Same as the common EVE-NG/GNS3 setting for this device.",
   "min_ram_mb": "min_ram_mb=4096 matches Cisco's own documented CSR1000v IOS-XE 17.3 minimum (1/2/4\nvCPU configs all list 4GB RAM as the floor - Cisco CSR1000v release notes). But\ndefault_ram_mb was set equal to that floor, giving the launched VM zero headroom\nabove the bare minimum - live-observed 2026-07-21 (config-lifecycle sweep, round 7):\n3 different csr1000vng-universalk9 instances all climbed to 100% of the 4096MB cap\nand sat there for 3+ minutes before host-guard's hang-watchdog killed them for 0%\nCPU (a real hang under memory pressure, not a slow-but-progressing boot - the\nwatchdog only fires on zero forward progress). 3 OTHER csr1000v/csr1000vng\ninstances in the same catalog HAD already passed earlier under lighter host load -\nconsistent with a device running exactly at its bare floor tipping over under real\nhypervisor overhead + host contention, not a deterministic per-image failure.\ndefault_ram_mb raised to 6144 (1.5x the floor) for real working margin, matching\nthis file's own pattern elsewhere (default set meaningfully above min, e.g.\nbarracuda/pfsense) - min_ram_mb stays at Cisco's documented 4096 floor, unchanged.",
   "nic": "Same as the common EVE-NG/GNS3 setting for this device.",
@@ -13,7 +14,7 @@
   "boot_timeout_sec": 3600,
   "console": "telnet",
   "console_init": "\r\n",
-  "cpu": 1,
+  "cpu": 2,
   "cpu_model": "host",
   "day0_channel": "cvac",
   "default_ram_mb": 6144,
