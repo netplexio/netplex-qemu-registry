@@ -3,14 +3,15 @@
  "source": "netplex-tested",
  "tested": "",
  "reasons": {
-  "min_ram_mb": "Vendor default."
+  "min_ram_mb": "Vendor default.",
+  "default_ram_mb": "4096 = the EVE-NG templates srlinux-ixr-d2l, -d3l and -d3 (ram: 4096). 2048 was too small: ixr-d2 and ixr-d3l devices hit their 2 GB limit and the kernel stopped sr_device_mgr / sr_mgmt_server (netplex box, 22 Dec 2026). Other chassis types have no EVE-NG template; not measured live, same figure."
  },
  "settings": {
   "boot_timeout_sec": 120,
   "console": "docker-exec",
   "console_init": "",
   "cpu": 2,
-  "default_ram_mb": 2048,
+  "default_ram_mb": 4096,
   "emulator": "docker",
   "image": "ghcr.io/nokia/srlinux:24.3.2",
   "min_ram_mb": 2048,

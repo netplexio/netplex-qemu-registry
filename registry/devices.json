@@ -6605,7 +6605,7 @@
 "console":"docker-exec",
 "console_init":"",
 "cpu":2,
-"default_ram_mb":2048,
+"default_ram_mb":4096,
 "emulator":"docker",
 "image":"ghcr.io/nokia/srlinux:24.3.2",
 "min_ram_mb":2048,

@@ -707,6 +707,7 @@
 },
 "srlinux": {
 "reasons": {
+"default_ram_mb": "4096 = the EVE-NG templates srlinux-ixr-d2l, -d3l and -d3 (ram: 4096). 2048 was too small: ixr-d2 and ixr-d3l devices hit their 2 GB limit and the kernel stopped sr_device_mgr / sr_mgmt_server (netplex box, 22 Dec 2026). Other chassis types have no EVE-NG template; not measured live, same figure.",
 "min_ram_mb": "Vendor default."
 },
 "tested": ""
