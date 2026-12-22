@@ -2,9 +2,13 @@
  "key": "mikrotik-chr",
  "source": "netplex-tested",
  "tested": "── MikroTik ─────────────────────────────────────────────────────────────────",
- "reasons": {},
+ "reasons": {
+  "config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into."
+ },
  "settings": {
   "boot_timeout_sec": 60,
+  "config_console": "none",
+  "config_console_reason": "MikroTik RouterOS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into. (RouterOS 6.49 does show a normal login on its console - checked 22 Dec 2026; the refusal is the decision, not a missing console.)",
   "console": "telnet",
   "console_init": "\r\n",
   "cpu": 1,

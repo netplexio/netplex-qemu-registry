@@ -5,10 +5,13 @@
  "reasons": {
   "emulator": "Vendor default.",
   "console": "console: \"telnet\" (serial), not \"vnc\" - the whole point of the memstick-\nserial build. console_init sends a blank line first since pfSense's console\ntype prompt (\"Console type [vt100]:\") accepts Enter for its own default.",
-  "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself)."
+  "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
+  "config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into."
  },
  "settings": {
   "boot_timeout_sec": 240,
+  "config_console": "none",
+  "config_console_reason": "pfSense: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into. Its day-0 settings still arrive on the day-0 disk.",
   "console": "telnet",
   "console_init": "\r\n",
   "cpu": 1,

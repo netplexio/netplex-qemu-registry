@@ -2872,6 +2872,8 @@
 },
 "cznic-bird":{
 "boot_timeout_sec":300,
+"config_console":"none",
+"config_console_reason":"CZ.NIC BIRD: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":1,
@@ -5038,6 +5040,8 @@
 },
 "mikrotik":{
 "boot_timeout_sec":60,
+"config_console":"none",
+"config_console_reason":"MikroTik RouterOS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into. (RouterOS 6.49 does show a normal login on its console - checked 22 Dec 2026; the refusal is the decision, not a missing console.)",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":1,
@@ -5083,6 +5087,8 @@
 },
 "mikrotik-chr":{
 "boot_timeout_sec":60,
+"config_console":"none",
+"config_console_reason":"MikroTik RouterOS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into. (RouterOS 6.49 does show a normal login on its console - checked 22 Dec 2026; the refusal is the decision, not a missing console.)",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":1,
@@ -5897,6 +5903,8 @@
 },
 "pa-vm":{
 "boot_timeout_sec":600,
+"config_console":"none",
+"config_console_reason":"Palo Alto PAN-OS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":4,
@@ -5930,6 +5938,8 @@
 },
 "paloalto":{
 "boot_timeout_sec":600,
+"config_console":"none",
+"config_console_reason":"Palo Alto PAN-OS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":4,
@@ -5951,6 +5961,8 @@
 },
 "paloalto-panorama":{
 "boot_timeout_sec":600,
+"config_console":"none",
+"config_console_reason":"Palo Alto Panorama: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":4,
@@ -5972,6 +5984,8 @@
 },
 "paloalto-panos":{
 "boot_timeout_sec":600,
+"config_console":"none",
+"config_console_reason":"Palo Alto PAN-OS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":4,
@@ -6014,6 +6028,8 @@
 },
 "panorama":{
 "boot_timeout_sec":600,
+"config_console":"none",
+"config_console_reason":"Palo Alto Panorama: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":4,
@@ -6035,6 +6051,8 @@
 },
 "panos":{
 "boot_timeout_sec":600,
+"config_console":"none",
+"config_console_reason":"Palo Alto PAN-OS: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":4,
@@ -6068,6 +6086,8 @@
 },
 "pfsense":{
 "boot_timeout_sec":240,
+"config_console":"none",
+"config_console_reason":"pfSense: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into. Its day-0 settings still arrive on the day-0 disk.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":1,
@@ -9281,7 +9301,7 @@
 "source":"netplex-tested"
 },
 "linux":{
-"source":"community"
+"source":"netplex-tested"
 },
 "loadbalancer-org-enterprise-va":{
 "source":"community"

@@ -334,6 +334,7 @@
 },
 "cznic-bird": {
 "reasons": {
+"config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "description": "Set after booting and testing this device in netplex.",
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },
@@ -560,8 +561,16 @@
 },
 "tested": ""
 },
+"linux": {
+"reasons": {
+"console": "Measured: the guest answers on VNC only; no text console is attached, so config cannot be read or written (graphical-only)."
+},
+"tested": "Booted in netplex 22 Dec 2026: the plain 'linux' disk image draws a graphical screen only (no text console), so it is kept as a graphical, 1-NIC generic Linux guest."
+},
 "mikrotik-chr": {
-"reasons": {},
+"reasons": {
+"config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into."
+},
 "tested": "── MikroTik ─────────────────────────────────────────────────────────────────"
 },
 "netapp-ontapsim": {
@@ -638,12 +647,14 @@
 },
 "paloalto-panorama": {
 "reasons": {
+"config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": ""
 },
 "paloalto-panos": {
 "reasons": {
+"config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
 "emulator": "Same as the common EVE-NG/GNS3 setting for this device.",
 "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device."
@@ -652,6 +663,7 @@
 },
 "pfsense": {
 "reasons": {
+"config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console": "console: \"telnet\" (serial), not \"vnc\" - the whole point of the memstick-\nserial build. console_init sends a blank line first since pfSense's console\ntype prompt (\"Console type [vt100]:\") accepts Enter for its own default.",
 "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
 "emulator": "Vendor default."

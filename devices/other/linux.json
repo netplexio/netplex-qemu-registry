@@ -1,7 +1,7 @@
 {
  "key": "linux",
- "source": "community",
- "tested": "",
+ "source": "netplex-tested",
+ "tested": "Booted in netplex 22 Dec 2026: the plain 'linux' disk image draws a graphical screen only (no text console), so it is kept as a graphical, 1-NIC generic Linux guest.",
  "settings": {
   "console": "vnc",
   "cpu": 2,
@@ -13,5 +13,8 @@
   "nic": "virtio-net-pci",
   "node_class": "imported-default",
   "qemu_arch": "x86_64"
+ },
+ "reasons": {
+  "console": "Measured: the guest answers on VNC only; no text console is attached, so config cannot be read or written (graphical-only)."
  }
 }

@@ -3,10 +3,13 @@
  "source": "netplex-tested",
  "tested": "",
  "reasons": {
-  "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
+  "vendor": "Same as the common EVE-NG/GNS3 setting for this device.",
+  "config_console": "Declared by product decision, not by a console measurement. netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into."
  },
  "settings": {
   "boot_timeout_sec": 600,
+  "config_console": "none",
+  "config_console_reason": "Palo Alto Panorama: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
   "console": "telnet",
   "console_init": "\r\n",
   "cpu": 4,
