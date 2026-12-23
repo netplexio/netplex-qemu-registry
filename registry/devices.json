@@ -1694,12 +1694,13 @@
 "boot_timeout_sec":420,
 "console":"telnet",
 "console_init":"\r\n",
-"cpu":2,
+"cpu":4,
 "cpu_model":"host",
-"default_ram_mb":4096,
+"default_ram_mb":6144,
 "description":"Checkpoint Gaia OS. No netplex-held image yet - hardware defaults only (kvm required), NOT live-boot-verified.",
 "disk_bus":"ide",
 "emulator":"qemu",
+"interfaces":4,
 "machine":"pc",
 "min_ram_mb":4096,
 "nic":"e1000",
@@ -2575,15 +2576,22 @@
 "vendor":"coreos-inc"
 },
 "cpsg":{
+"boot_timeout_sec":420,
 "console":"telnet",
+"console_init":"\r\n",
 "cpu":4,
+"cpu_model":"host",
 "default_ram_mb":6144,
+"description":"Checkpoint Gaia OS. No netplex-held image yet - hardware defaults only (kvm required), NOT live-boot-verified.",
+"disk_bus":"ide",
 "emulator":"qemu",
 "interfaces":4,
 "machine":"pc",
-"min_ram_mb":256,
-"node_class":"imported-default",
-"qemu_arch":"x86_64"
+"min_ram_mb":4096,
+"nic":"e1000",
+"node_class":"firewall",
+"role":"firewall",
+"vendor":"checkpoint"
 },
 "csp-vpn-gate":{
 "boot_timeout_sec":240,
@@ -8843,7 +8851,8 @@
 "source":"community"
 },
 "cpsg":{
-"source":"community"
+"alias_of":"checkpoint-gaia",
+"source":"netplex-tested"
 },
 "csp-vpn-gate":{
 "source":"netplex-tested"

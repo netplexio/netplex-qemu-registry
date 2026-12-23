@@ -165,9 +165,10 @@
 },
 "checkpoint-gaia": {
 "reasons": {
-"vendor": "Same as the common EVE-NG/GNS3 setting for this device."
+"cpu": "Same as the common EVE-NG setting for this device (its cpsg template: 4 CPUs).",
+"default_ram_mb": "Same as the common EVE-NG setting for this device (its cpsg template: 6144 MB)."
 },
-"tested": "Settings were checked by booting this device in netplex."
+"tested": "Check Point Gaia / Security Gateway: image folders 'cpsg-*', 'cpsms-*' and 'Check_Point_*' are this one device."
 },
 "cips": {
 "reasons": {
