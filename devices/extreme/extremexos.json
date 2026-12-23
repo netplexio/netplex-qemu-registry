@@ -1,9 +1,11 @@
 {
  "key": "extremexos",
  "source": "netplex-tested",
- "tested": "\"extremexos-*\" image folder format",
+ "tested": "Extreme Networks ExtremeXOS (EXOS): image folders 'extremexos-*', 'extreme-xos-*' and 'EXOS-VM*' are this one device.",
  "reasons": {
-  "console": "Set after booting and testing this device in netplex."
+  "emulator": "VERIFIED 2026-06-01: ExtremeXOS 21.1 boots with IDE bus (hda.qcow2).\nDespite vendor docs saying sata, the kernel mounts /dev/hda* → must use ide.",
+  "console": "Set after booting and testing this device in netplex.",
+  "qemu_version_default": "Same as the common EVE-NG setting for this device (its extremexos template names QEMU 4.1.0)."
  },
  "settings": {
   "boot_timeout_sec": 180,
