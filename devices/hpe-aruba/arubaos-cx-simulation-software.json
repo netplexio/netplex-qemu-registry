@@ -2,10 +2,13 @@
  "key": "arubaos-cx-simulation-software",
  "source": "community",
  "tested": "",
+ "reasons": {
+  "cpu": "4 vCPU, not EVE-NG's 2 - measured 23 Dec 2026. The AOS-CX kernel has no KVM clock and times its own TSC against the PIT; inside a VM host (nested virtualisation, e.g. an appliance VM) that fails ('Marking TSC unstable', clock = hpet) and with 2 vCPU the system services time out (no login in 10+ min, also with EVE-NG's own qemu line). 4 vCPU = login after about 8 min there. On bare metal 2 vCPU logs in under 2 min and 4 costs nothing."
+ },
  "settings": {
   "category": "multilayer_switch",
   "console": "telnet",
-  "cpu": 2,
+  "cpu": 4,
   "default_ram_mb": 4096,
   "emulator": "qemu",
   "interfaces": 8,

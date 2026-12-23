@@ -5,14 +5,16 @@
  "reasons": {
   "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device.",
   "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
-  "config_dialect": "Same as the common EVE-NG/GNS3 setting for this device."
+  "config_dialect": "Same as the common EVE-NG/GNS3 setting for this device.",
+  "cpu": "4 vCPU, not EVE-NG's 2 - measured 23 Dec 2026. The AOS-CX kernel has no KVM clock and times its own TSC against the PIT; inside a VM host (nested virtualisation, e.g. an appliance VM) that fails ('Marking TSC unstable', clock = hpet) and with 2 vCPU the system services time out (no login in 10+ min, also with EVE-NG's own qemu line). 4 vCPU = login after about 8 min there. On bare metal 2 vCPU logs in under 2 min and 4 costs nothing.",
+  "boot_timeout_sec": "900 s, not 600: on a VM host the 4 vCPU boot reached login after about 480 s (23 Dec 2026); 600 s left no room on a busy host."
  },
  "settings": {
-  "boot_timeout_sec": 600,
+  "boot_timeout_sec": 900,
   "config_dialect": "arubacx",
   "console": "telnet",
   "console_init": "\r\n",
-  "cpu": 2,
+  "cpu": 4,
   "default_ram_mb": 4096,
   "description": "ArubaOS-CX virtual switch - needs 2 vCPUs per the vendor template and at least 1.5 GB RAM to boot.",
   "disk_bus": "virtio",
