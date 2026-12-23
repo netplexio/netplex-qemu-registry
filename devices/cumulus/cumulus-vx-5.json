@@ -1,0 +1,28 @@
+{
+ "key": "cumulus-vx-5",
+ "source": "netplex-tested",
+ "tested": "Cumulus VX 5.9.1 was booted in netplex with these settings; saving with 'nv config save' was checked on it.",
+ "reasons": {
+  "console": "Cumulus Linux 5 writes its boot and its login to the serial console; the login opens about 6 minutes after start.",
+  "default_ram_mb": "Measured: 5.9.1 uses about 1.1 GB once it is up, so 1024 MB is too small.",
+  "disk_bus": "Same as the common EVE-NG setting for this device (virtio disk).",
+  "machine": "Same as the common EVE-NG setting for this device."
+ },
+ "settings": {
+  "boot_timeout_sec": 600,
+  "config_dialect": "cumulus",
+  "console": "telnet",
+  "console_init": "\r\n",
+  "cpu": 1,
+  "cpu_model": "host",
+  "default_ram_mb": 2048,
+  "disk_bus": "virtio",
+  "emulator": "qemu",
+  "machine": "pc",
+  "min_ram_mb": 2048,
+  "nic": "virtio-net-pci",
+  "node_class": "switch",
+  "role": "switchL3",
+  "vendor": "cumulus"
+ }
+}
