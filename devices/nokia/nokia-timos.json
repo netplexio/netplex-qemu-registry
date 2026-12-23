@@ -6,7 +6,9 @@
   "vendor": "Same as the common EVE-NG/GNS3 setting for this device.",
   "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device.",
   "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
-  "boot_timeout_sec": "Set after booting and testing this device in netplex."
+  "boot_timeout_sec": "Set after booting and testing this device in netplex.",
+  "timos_line": "Same as the EVE-NG timos-ng template. SR OS reads its chassis from this line at start; without it SR OS 21.10 stops with 'CORE0 dead' and restarts about 2 minutes after Login (tested in netplex, 23 Dec 2026).",
+  "timos_line_from_major": "EVE-NG gives this line only in its newer (-ng) templates, for SR OS 19 and newer. SR OS 12.0 does not know the cpm-1s card and starts fine without a line (tested in netplex, 23 Dec 2026)."
  },
  "settings": {
   "boot_timeout_sec": 750,
@@ -26,6 +28,8 @@
   ],
   "qemu_version_default": "2.12.0",
   "role": "router",
+  "timos_line": "slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28",
+  "timos_line_from_major": 19,
   "vendor": "nokia"
  }
 }

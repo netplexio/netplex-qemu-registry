@@ -13,6 +13,8 @@
   "nic": "virtio-net-pci",
   "node_class": "imported-default",
   "qemu_arch": "x86_64",
+  "timos_line": "slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28",
+  "timos_line_from_major": 19,
   "vendor": "nokia"
  }
 }

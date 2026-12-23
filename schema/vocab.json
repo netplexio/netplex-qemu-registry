@@ -41,6 +41,8 @@
   "recommended_ram_mb",
   "reserved_interfaces",
   "role",
+  "timos_line",
+  "timos_line_from_major",
   "vendor",
   "virtio_extras"
  ],

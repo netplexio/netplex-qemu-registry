@@ -12,6 +12,7 @@
   "min_ram_mb": 256,
   "nic": "virtio-net-pci",
   "node_class": "imported-default",
-  "qemu_arch": "x86_64"
+  "qemu_arch": "x86_64",
+  "timos_line": "slot=A chassis=SR-12 card=cpm5"
  }
 }

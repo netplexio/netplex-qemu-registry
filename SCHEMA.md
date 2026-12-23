@@ -43,5 +43,7 @@ Every value comes from a **closed list** (`schema/vocab.json`) or a strict range
 | `cpu_quota_period_us` `cpu_quota_burst` | 1000-1000000; above 0 and at most 100 |
 | `reserved_interfaces` `extra_disks` | short lists of plain name/label objects or file names (never a path) |
 | `config_console` | `none` |
+| `timos_line` | Nokia SR OS chassis line, space-separated `key=value` words (`slot=A chassis=SR-12 card=cpm5`); no comma, quote or colon |
+| `timos_line_from_major` | 1-99: give the line only to images whose version starts at this number or higher |
 
 `registry/devices.json` (generated) is `{"schema": 2, "devices": {key: settings}, "meta": {key: {source, alias_of?, group?}}}` — the file netplex downloads.
