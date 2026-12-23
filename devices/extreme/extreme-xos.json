@@ -1,25 +1,5 @@
 {
  "key": "extreme-xos",
  "source": "netplex-tested",
- "tested": "── Extreme Networks ─────────────────────────────────────────────────────────",
- "reasons": {
-  "emulator": "VERIFIED 2026-06-01: ExtremeXOS 21.1 boots with IDE bus (hda.qcow2).\nDespite vendor docs saying sata, the kernel mounts /dev/hda* → must use ide.",
-  "console": "Set after booting and testing this device in netplex."
- },
- "settings": {
-  "boot_timeout_sec": 180,
-  "console": "vnc",
-  "console_init": "",
-  "cpu": 1,
-  "cpu_model": "host",
-  "default_ram_mb": 2048,
-  "disk_bus": "ide",
-  "emulator": "qemu",
-  "machine": "pc",
-  "min_ram_mb": 512,
-  "nic": "e1000",
-  "node_class": "switch",
-  "role": "switchL3",
-  "vendor": "extreme"
- }
+ "alias_of": "extremexos"
 }
