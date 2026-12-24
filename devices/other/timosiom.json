@@ -11,6 +11,7 @@
   "machine": "pc",
   "min_ram_mb": 256,
   "node_class": "imported-default",
-  "qemu_arch": "x86_64"
+  "qemu_arch": "x86_64",
+  "timos_line": "slot=1 chassis=SR-12 card=iom3-xp-b mda/1=m10-1gb-sfp-b mda/2=isa-bb"
  }
 }
