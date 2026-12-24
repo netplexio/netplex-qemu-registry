@@ -17,9 +17,6 @@ KEY_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
 MACHINE_RE = re.compile(r"^(pc|q35)(-[A-Za-z0-9._]{1,40})?$")
 CPU_RE = re.compile(r"^[A-Za-z0-9_+,=.-]{1,200}$")
 DISK_FILE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
-# Nokia SR OS chassis line: space-separated key=value / key/N=value words only (no comma, quote or colon)
-TIMOS_RE = re.compile(r"^[A-Za-z0-9]{1,16}(?:/[0-9]{1,2})?=[A-Za-z0-9+._-]{1,40}"
-                      r"(?: [A-Za-z0-9]{1,16}(?:/[0-9]{1,2})?=[A-Za-z0-9+._-]{1,40}){0,23}$")
 SOURCES = ("netplex-tested", "community")
 GROUPS = ("tool-node", "windows", "vrnetlab")  # which family of runtime a netplex-tested device belongs to
 NEVER = ("qemu_extra_args",)
@@ -64,7 +61,6 @@ def checkers(voc):
         "microvm_engine": enum("microvm_engine"), "firmware": enum("firmware"),
         "boot_order": lambda v: isinstance(v, list) and all(x in voc["boot_order"] for x in v),
         "cpu_model": lambda v: isinstance(v, str) and bool(CPU_RE.match(v)),
-        "timos_line": lambda v: isinstance(v, str) and bool(TIMOS_RE.match(v)), "timos_line_from_major": rng(1, 99),
         "console_init": lambda v: isinstance(v, str) and len(v) <= 16,
         "config_console": lambda v: v in ("none",), "kvm": lambda v: isinstance(v, bool),
         "console_port_mode": lambda v: v in ("normal", "none", "spare"), "console_spare_ports": rng(1, 3),

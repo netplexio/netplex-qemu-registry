@@ -5664,8 +5664,6 @@
 "qemu_arch":"x86_64",
 "recommended_ram_mb":4096,
 "role":"router",
-"timos_line":"slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28",
-"timos_line_from_major":19,
 "vendor":"nokia"
 },
 "nokia-timos":{
@@ -5686,8 +5684,6 @@
 ],
 "qemu_version_default":"2.12.0",
 "role":"router",
-"timos_line":"slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28",
-"timos_line_from_major":19,
 "vendor":"nokia"
 },
 "nokia-timoscpm":{
@@ -5708,7 +5704,6 @@
 ],
 "qemu_version_default":"2.12.0",
 "role":"router",
-"timos_line":"slot=A chassis=SR-12 card=cpm5",
 "vendor":"nokia"
 },
 "nokia-vsim":{
@@ -5722,8 +5717,6 @@
 "nic":"virtio-net-pci",
 "node_class":"imported-default",
 "qemu_arch":"x86_64",
-"timos_line":"slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28",
-"timos_line_from_major":19,
 "vendor":"nokia"
 },
 "nsvpx":{
@@ -6802,8 +6795,6 @@
 ],
 "qemu_version_default":"2.12.0",
 "role":"router",
-"timos_line":"slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28",
-"timos_line_from_major":19,
 "vendor":"nokia"
 },
 "timos-ng":{
@@ -6816,8 +6807,7 @@
 "min_ram_mb":256,
 "nic":"virtio-net-pci",
 "node_class":"imported-default",
-"qemu_arch":"x86_64",
-"timos_line":"slot=A chassis=sr-1s card=cpm-1s slot=1 card=xcm-1s mda/1=s18-100gb-qsfp28"
+"qemu_arch":"x86_64"
 },
 "timoscpm":{
 "console":"telnet",
@@ -6828,8 +6818,7 @@
 "machine":"pc",
 "min_ram_mb":256,
 "node_class":"imported-default",
-"qemu_arch":"x86_64",
-"timos_line":"slot=A chassis=SR-12 card=cpm5"
+"qemu_arch":"x86_64"
 },
 "timoscpm-ng":{
 "console":"telnet",
@@ -6841,8 +6830,7 @@
 "min_ram_mb":256,
 "nic":"virtio-net-pci",
 "node_class":"imported-default",
-"qemu_arch":"x86_64",
-"timos_line":"slot=A chassis=SR-12 card=cpm5"
+"qemu_arch":"x86_64"
 },
 "timosiom":{
 "console":"telnet",
@@ -6853,8 +6841,7 @@
 "machine":"pc",
 "min_ram_mb":256,
 "node_class":"imported-default",
-"qemu_arch":"x86_64",
-"timos_line":"slot=1 chassis=SR-12 card=iom3-xp-b mda/1=m10-1gb-sfp-b mda/2=isa-bb"
+"qemu_arch":"x86_64"
 },
 "timosiom-ng":{
 "console":"telnet",
@@ -6866,8 +6853,7 @@
 "min_ram_mb":256,
 "nic":"virtio-net-pci",
 "node_class":"imported-default",
-"qemu_arch":"x86_64",
-"timos_line":"chassis=sr-12 slot=1 card=iom4-e mda/1=me10-10gb-sfp+"
+"qemu_arch":"x86_64"
 },
 "tiny-core-linux":{
 "category":"guest",

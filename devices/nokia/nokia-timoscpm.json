@@ -3,8 +3,7 @@
  "source": "netplex-tested",
  "tested": "",
  "reasons": {
-  "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device.",
-  "timos_line": "Same as the EVE-NG timoscpm and timoscpm-ng templates (chassis and card of the control card)."
+  "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device."
  },
  "settings": {
   "boot_timeout_sec": 600,
@@ -24,7 +23,6 @@
   ],
   "qemu_version_default": "2.12.0",
   "role": "router",
-  "timos_line": "slot=A chassis=SR-12 card=cpm5",
   "vendor": "nokia"
  }
 }

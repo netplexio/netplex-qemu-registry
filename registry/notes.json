@@ -601,9 +601,7 @@
 },
 "nokia-sros": {
 "reasons": {
-"nic": "Same as the common EVE-NG/GNS3 setting for this device.",
-"timos_line": "Same line as Nokia TiMOS: SR OS reads its chassis from it at start (EVE-NG timos-ng template).",
-"timos_line_from_major": "EVE-NG gives this line only in its newer (-ng) templates, for SR OS 19 and newer. SR OS 12.0 does not know the cpm-1s card and starts fine without a line (tested in netplex, 23 Dec 2026)."
+"nic": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": "── Short-name aliases for images that don't match longer profile keys ──"
 },
@@ -612,16 +610,13 @@
 "boot_timeout_sec": "Set after booting and testing this device in netplex.",
 "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
 "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device.",
-"timos_line": "Same as the EVE-NG timos-ng template. SR OS reads its chassis from this line at start; without it SR OS 21.10 stops with 'CORE0 dead' and restarts about 2 minutes after Login (tested in netplex, 23 Dec 2026).",
-"timos_line_from_major": "EVE-NG gives this line only in its newer (-ng) templates, for SR OS 19 and newer. SR OS 12.0 does not know the cpm-1s card and starts fine without a line (tested in netplex, 23 Dec 2026).",
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": "── Nokia ────────────────────────────────────────────────────────────────────"
 },
 "nokia-timoscpm": {
 "reasons": {
-"qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device.",
-"timos_line": "Same as the EVE-NG timoscpm and timoscpm-ng templates (chassis and card of the control card)."
+"qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": ""
 },
