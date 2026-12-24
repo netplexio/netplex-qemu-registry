@@ -7860,7 +7860,7 @@
 "emulator":"qemu",
 "machine":"pc",
 "min_enforcement":true,
-"min_enforcement_msg":"Viptela vEdge Cloud requires minimum 1 GB RAM and 8 vCPUs",
+"min_enforcement_msg":"Viptela vEdge Cloud requires minimum 1 GB RAM and 1 vCPU",
 "min_ram_mb":1024,
 "nic":"e1000",
 "node_class":"router",
