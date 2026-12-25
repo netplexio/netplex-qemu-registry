@@ -820,6 +820,12 @@
 },
 "tested": "Settings were checked by booting this device in netplex."
 },
+"vrnetlab-cisco-csr1000v": {
+"reasons": {
+"cpu": "2 vCPUs: with 1 vCPU the IOS-XE guest inside the container showed no prompt in 1505 s; with 2 vCPUs the same image on the same box reached it in 773 s (measured in netplex 25 Dec 2026). Same finding as the csr1000v as a normal VM."
+},
+"tested": ""
+},
 "vrnetlab-dell-sonic": {
 "reasons": {
 "boot_timeout_sec": "SONiC's own native profile (sonic-vs, below) already needs 300s; SONiC +\nvrnetlab's nested-QEMU/health-probe overhead (mikrotik's +60s pattern)\nbudgets more.",
