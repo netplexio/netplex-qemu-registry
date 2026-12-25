@@ -8347,6 +8347,8 @@
 },
 "zabbix":{
 "boot_timeout_sec":300,
+"config_console":"none",
+"config_console_reason":"Zabbix: netplex does not read or write this device's configuration over its console: per-vendor console configuration was ruled out for netplex (a product decision of September 2026), so the device is imported, recognised, run and wired, but never typed into.",
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
