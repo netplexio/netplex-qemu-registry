@@ -55,6 +55,7 @@
 },
 "arista-veos": {
 "reasons": {
+"boot_timeout_sec": "A first start of vEOS-lab took 630 to 695 seconds to reach the login prompt.",
 "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },
@@ -768,6 +769,7 @@
 },
 "veos": {
 "reasons": {
+"boot_timeout_sec": "A first start of vEOS-lab took 630 to 695 seconds to reach the login prompt.",
 "day0_channel": "vEOS-lab only - see \"arista-veos\" above.",
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },

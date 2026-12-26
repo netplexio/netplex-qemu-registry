@@ -361,7 +361,7 @@
 "vendor":"arista"
 },
 "arista-veos":{
-"boot_timeout_sec":360,
+"boot_timeout_sec":720,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
@@ -7163,7 +7163,7 @@
 "qemu_arch":"x86_64"
 },
 "veos":{
-"boot_timeout_sec":360,
+"boot_timeout_sec":720,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,

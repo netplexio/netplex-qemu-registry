@@ -3,11 +3,12 @@
  "source": "netplex-tested",
  "tested": "Settings were checked by booting this device in netplex.",
  "reasons": {
+  "boot_timeout_sec": "A first start of vEOS-lab took 630 to 695 seconds to reach the login prompt.",
   "vendor": "Same as the common EVE-NG/GNS3 setting for this device.",
   "day0_channel": "vEOS-lab only - see \"arista-veos\" above."
  },
  "settings": {
-  "boot_timeout_sec": 360,
+  "boot_timeout_sec": 720,
   "console": "telnet",
   "console_init": "\r\n",
   "cpu": 2,
