@@ -831,6 +831,12 @@
 },
 "tested": "Settings were checked by booting this device in netplex."
 },
+"vrnetlab-cisco-csr1000v": {
+"reasons": {
+"cpu": "2 vCPUs: with 1 vCPU the IOS-XE guest inside the container showed no prompt in 1505 s; with 2 vCPUs the same image on the same box reached it in 773 s (measured in netplex 25 Dec 2026). Same finding as the csr1000v as a normal VM."
+},
+"tested": ""
+},
 "vrnetlab-dell-sonic": {
 "reasons": {
 "boot_timeout_sec": "SONiC's own native profile (sonic-vs, below) already needs 300s; SONiC +\nvrnetlab's nested-QEMU/health-probe overhead (mikrotik's +60s pattern)\nbudgets more.",
@@ -877,6 +883,7 @@
 },
 "vsrx": {
 "reasons": {
+"boot_timeout_sec": "Measured in netplex on 28 Dec 2026: vSRX 12.1X47-D20.7 (2 CPUs, 4 GB RAM), started alone on an idle test machine, showed its login prompt 611 to 616 seconds after start. 600 s ran out before it was ready; 900 s covers the measured boot with room for a busy machine. Newer vSRX versions were not measured.",
 "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
 "qemu_version_default": "default_ram_mb bumped 2048->4096 (2026-08-19) - same real evidence as\n\"juniper-vsrx\" above (this is the alias actually reachable for a bare \"vsrx\"-\nnamed image, so it needs the same fix, not just its sibling entry).",
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."

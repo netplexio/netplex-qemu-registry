@@ -4762,7 +4762,7 @@
 "vendor":"juniper"
 },
 "juniper-vsrx":{
-"boot_timeout_sec":600,
+"boot_timeout_sec":900,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
@@ -7685,7 +7685,7 @@
 "boot_timeout_sec":2700,
 "console":"docker-exec",
 "console_init":"",
-"cpu":1,
+"cpu":2,
 "default_ram_mb":4096,
 "description":"Cisco CSR1000v via vrnetlab (containerized QEMU wrapper) - needs the full 4096 MB of the inner IOS-XE VM.",
 "emulator":"docker",
@@ -7804,7 +7804,7 @@
 "vendor":"cisco"
 },
 "vsrx":{
-"boot_timeout_sec":600,
+"boot_timeout_sec":900,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,

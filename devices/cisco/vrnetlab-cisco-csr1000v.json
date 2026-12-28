@@ -2,12 +2,14 @@
  "key": "vrnetlab-cisco-csr1000v",
  "source": "netplex-tested",
  "tested": "",
- "reasons": {},
+ "reasons": {
+  "cpu": "2 vCPUs: with 1 vCPU the IOS-XE guest inside the container showed no prompt in 1505 s; with 2 vCPUs the same image on the same box reached it in 773 s (measured in netplex 25 Dec 2026). Same finding as the csr1000v as a normal VM."
+ },
  "settings": {
   "boot_timeout_sec": 2700,
   "console": "docker-exec",
   "console_init": "",
-  "cpu": 1,
+  "cpu": 2,
   "default_ram_mb": 4096,
   "description": "Cisco CSR1000v via vrnetlab (containerized QEMU wrapper) - needs the full 4096 MB of the inner IOS-XE VM.",
   "emulator": "docker",

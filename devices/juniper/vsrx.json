@@ -3,12 +3,13 @@
  "source": "netplex-tested",
  "tested": "Settings were checked by booting this device in netplex.",
  "reasons": {
+  "boot_timeout_sec": "Measured in netplex on 28 Dec 2026: vSRX 12.1X47-D20.7 (2 CPUs, 4 GB RAM), started alone on an idle test machine, showed its login prompt 611 to 616 seconds after start. 600 s ran out before it was ready; 900 s covers the measured boot with room for a busy machine. Newer vSRX versions were not measured.",
   "vendor": "Same as the common EVE-NG/GNS3 setting for this device.",
   "qemu_version_default": "default_ram_mb bumped 2048->4096 (2026-08-19) - same real evidence as\n\"juniper-vsrx\" above (this is the alias actually reachable for a bare \"vsrx\"-\nnamed image, so it needs the same fix, not just its sibling entry).",
   "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself)."
  },
  "settings": {
-  "boot_timeout_sec": 600,
+  "boot_timeout_sec": 900,
   "console": "telnet",
   "console_init": "\r\n",
   "cpu": 2,
