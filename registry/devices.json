@@ -4762,7 +4762,7 @@
 "vendor":"juniper"
 },
 "juniper-vsrx":{
-"boot_timeout_sec":600,
+"boot_timeout_sec":900,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
@@ -7804,7 +7804,7 @@
 "vendor":"cisco"
 },
 "vsrx":{
-"boot_timeout_sec":600,
+"boot_timeout_sec":900,
 "console":"telnet",
 "console_init":"\r\n",
 "cpu":2,
