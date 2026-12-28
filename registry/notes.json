@@ -37,10 +37,10 @@
 },
 "aoscx": {
 "reasons": {
-"boot_timeout_sec": "Start time limit 1200 s: on a host CPU that cannot scale a VM's clock the login came after 697 s with 4 vCPU (28 Dec 2026); a host that can: about 180 s.",
+"boot_timeout_sec": "Start time limit 1200 s: with 4 vCPUs and without the slower clock (a host CPU that cannot scale it) ArubaOS-CX 10.14 showed its login after 375-411 s, 10.07 after up to 906 s; with the slower clock 10.14 after 81 s (28 Dec 2026).",
 "config_dialect": "Same as the common EVE-NG/GNS3 setting for this device.",
-"cpu": "4 vCPUs: ArubaOS-CX 10.07 with 2 vCPUs showed no login in 1200 s on a Xeon E5 v2 host; with 4 vCPUs the same image on such hosts reached it (697 s and 906 s to the login line, 270 s to logged in; measured in netplex 28 Dec 2026).",
-"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected. On a host CPU that cannot scale it (Xeon E5 v2, measured 28 Dec 2026) the VM starts without this option: 4 vCPU reached the login after 697 s and 906 s, 2 vCPU not in 1200 s.",
+"cpu": "4 vCPUs: ArubaOS-CX 10.07 with 2 vCPUs and without the slower clock showed no login in 1200 s on a Xeon Gold 6152; with 4 vCPUs the same image there reached it after 697 s and 906 s (28 Dec 2026).",
+"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host. Measured 28 Dec 2026 inside a VM host, ArubaOS-CX 10.14, 4 vCPUs, 4 GB: on a Xeon Gold 6152 the login came after 81 s with it, and not in 1200 s without it. A Xeon E5-2690 v2 cannot scale the clock: the VM starts without this option, login after 375 s and 411 s.",
 "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
 "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device."
 },
@@ -72,10 +72,10 @@
 },
 "arubacx": {
 "reasons": {
-"boot_timeout_sec": "Start time limit 1200 s: on a host CPU that cannot scale a VM's clock the login came after 697 s with 4 vCPU (28 Dec 2026); a host that can: about 180 s.",
+"boot_timeout_sec": "Start time limit 1200 s: with 4 vCPUs and without the slower clock (a host CPU that cannot scale it) ArubaOS-CX 10.14 showed its login after 375-411 s, 10.07 after up to 906 s; with the slower clock 10.14 after 81 s (28 Dec 2026).",
 "config_dialect": "Same as the common EVE-NG/GNS3 setting for this device.",
-"cpu": "4 vCPUs: ArubaOS-CX 10.07 with 2 vCPUs showed no login in 1200 s on a Xeon E5 v2 host; with 4 vCPUs the same image on such hosts reached it (697 s and 906 s to the login line, 270 s to logged in; measured in netplex 28 Dec 2026).",
-"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected. On a host CPU that cannot scale it (Xeon E5 v2, measured 28 Dec 2026) the VM starts without this option: 4 vCPU reached the login after 697 s and 906 s, 2 vCPU not in 1200 s.",
+"cpu": "4 vCPUs: ArubaOS-CX 10.07 with 2 vCPUs and without the slower clock showed no login in 1200 s on a Xeon Gold 6152; with 4 vCPUs the same image there reached it after 697 s and 906 s (28 Dec 2026).",
+"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host. Measured 28 Dec 2026 inside a VM host, ArubaOS-CX 10.14, 4 vCPUs, 4 GB: on a Xeon Gold 6152 the login came after 81 s with it, and not in 1200 s without it. A Xeon E5-2690 v2 cannot scale the clock: the VM starts without this option, login after 375 s and 411 s.",
 "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
 "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device."
 },
@@ -83,9 +83,9 @@
 },
 "arubaos-cx-simulation-software": {
 "reasons": {
-"boot_timeout_sec": "Start time limit 1200 s: on a host CPU that cannot scale a VM's clock the login came after 697 s with 4 vCPU (28 Dec 2026); a host that can: about 180 s.",
-"cpu": "4 vCPUs: ArubaOS-CX 10.07 with 2 vCPUs showed no login in 1200 s on a Xeon E5 v2 host; with 4 vCPUs the same image on such hosts reached it (697 s and 906 s to the login line, 270 s to logged in; measured in netplex 28 Dec 2026).",
-"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected. On a host CPU that cannot scale it (Xeon E5 v2, measured 28 Dec 2026) the VM starts without this option: 4 vCPU reached the login after 697 s and 906 s, 2 vCPU not in 1200 s."
+"boot_timeout_sec": "Start time limit 1200 s: with 4 vCPUs and without the slower clock (a host CPU that cannot scale it) ArubaOS-CX 10.14 showed its login after 375-411 s, 10.07 after up to 906 s; with the slower clock 10.14 after 81 s (28 Dec 2026).",
+"cpu": "4 vCPUs: ArubaOS-CX 10.07 with 2 vCPUs and without the slower clock showed no login in 1200 s on a Xeon Gold 6152; with 4 vCPUs the same image there reached it after 697 s and 906 s (28 Dec 2026).",
+"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host. Measured 28 Dec 2026 inside a VM host, ArubaOS-CX 10.14, 4 vCPUs, 4 GB: on a Xeon Gold 6152 the login came after 81 s with it, and not in 1200 s without it. A Xeon E5-2690 v2 cannot scale the clock: the VM starts without this option, login after 375 s and 411 s."
 },
 "tested": ""
 },
