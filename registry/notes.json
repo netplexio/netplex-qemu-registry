@@ -38,6 +38,7 @@
 "aoscx": {
 "reasons": {
 "config_dialect": "Same as the common EVE-NG/GNS3 setting for this device.",
+"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected.",
 "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
 "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device."
 },
@@ -70,10 +71,17 @@
 "arubacx": {
 "reasons": {
 "config_dialect": "Same as the common EVE-NG/GNS3 setting for this device.",
+"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected.",
 "min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device.",
 "qemu_version_default": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": "ArubaOS-CX simulator - VERIFIED 2026-06-25: will NOT boot on the generic 512 MB default\n(it just sits at a black serial console forever); needs ~1.5 GB+. Keys cover the registered\nname (arubacx) and the canonical alias (aos-cx). x86_64, virtio."
+},
+"arubaos-cx-simulation-software": {
+"reasons": {
+"cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected."
+},
+"tested": ""
 },
 "asa": {
 "reasons": {

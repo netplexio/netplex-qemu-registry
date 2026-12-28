@@ -2,10 +2,14 @@
  "key": "arubaos-cx-simulation-software",
  "source": "community",
  "tested": "",
+ "reasons": {
+  "cpu_model": "Slower guest clock (105 MHz) + HPET, only on a host CPU that can scale it. This kernel has no KVM clock and gives its own clock up inside a VM host; measured 28 Dec 2026 on a nested Xeon Gold 6152, ArubaOS-CX 10.07, 2 vCPU, 4 GB: login line after 181 s, without it the clock is rejected."
+ },
  "settings": {
   "category": "multilayer_switch",
   "console": "telnet",
   "cpu": 2,
+  "cpu_model": "host,tsc-frequency=105000000",
   "default_ram_mb": 4096,
   "emulator": "qemu",
   "interfaces": 8,
