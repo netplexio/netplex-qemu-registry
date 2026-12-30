@@ -700,12 +700,6 @@
 },
 "tested": ""
 },
-"silveredge": {
-"reasons": {
-"nic": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": "── Silver Peak / Aruba EdgeConnect (SilverEdge / VXOA) ────────────────────────\nNo profile existed for this vendor before 2026-07-18 - \"silveredge\"/\"silver_peak\"\nmatched no PROFILES key, so get_profile() fell back to GENERIC_KVM_PROFILE\n(512MB/1 vCPU). Live-reproduced: the real image (silveredge-8.1.9.6.tar,\nVXOA 8.1.9.6) booted with a raw `qemu-system-x86_64 -m 512 -smp 1` never got\npast the GRUB menu after 5.5+ minutes (0 bytes of further serial output,\nQEMU process alive the whole time - not a crash, a boot that never progresses\nunder memory pressure). The identical image at -m 4096 -smp 2 reached a full\n\"silverpeak login:\" VXOA prompt in under 4 minutes. Same \"unknown vendor\nsilently gets the 512MB generic floor\" failure class already fixed for isrv/\nNX-OS/FortiGate above (see those comments) - min/default set from the PROVEN\n4096MB/2-vCPU boot, not a vendor-doc guess."
-},
 "sonic-vs": {
 "reasons": {},
 "tested": "── SONiC (open-source NOS) ──────────────────────────────────────────────────\nSONiC-VS = the community \"Virtual Switch\" KVM image - the standard emulation\nroute for SONiC. It boots a full containerised NOS internally, so it is slow\nto come up and RAM-hungry. Login: admin / YourPaSsWoRd. Serial console over telnet."
