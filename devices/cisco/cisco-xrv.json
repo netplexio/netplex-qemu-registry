@@ -1,7 +1,11 @@
 {
- "key": "xrv8102",
- "source": "community",
+ "key": "cisco-xrv",
+ "source": "netplex-tested",
  "tested": "",
+ "reasons": {
+  "config_dialect": "Vendor default.",
+  "nic": "Same as the common EVE-NG/GNS3 setting for this device."
+ },
  "settings": {
   "boot_timeout_sec": 600,
   "config_dialect": "iosxr",
@@ -24,9 +28,5 @@
   "recommended_ram_mb": 4096,
   "role": "router",
   "vendor": "cisco"
- },
- "reasons": {
-  "config_dialect": "Vendor default.",
-  "nic": "Same as the common EVE-NG/GNS3 setting for this device."
  }
 }

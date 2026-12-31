@@ -267,6 +267,13 @@
 },
 "tested": ""
 },
+"cisco-xrv": {
+"reasons": {
+"config_dialect": "Vendor default.",
+"nic": "Same as the common EVE-NG/GNS3 setting for this device."
+},
+"tested": ""
+},
 "clavister-netshield": {
 "reasons": {
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
@@ -943,13 +950,6 @@
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": "Settings follow the common EVE-NG/GNS3 setup for this device and were checked in netplex."
-},
-"xrv8102": {
-"reasons": {
-"config_dialect": "Vendor default.",
-"nic": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": ""
 },
 "xrv9k": {
 "reasons": {
