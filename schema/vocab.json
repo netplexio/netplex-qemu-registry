@@ -77,6 +77,8 @@
    "vnc"
   ],
   "day0_channel": [
+   "iosxr-config-iso",
+   "junos-vmm-usb-disk",
    "asav-day0",
    "cloud-init",
    "cvac",

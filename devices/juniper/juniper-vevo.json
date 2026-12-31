@@ -11,6 +11,7 @@
   "console_init": "\r\n",
   "cpu": 4,
   "cpu_model": "qemu64",
+  "day0_channel": "junos-vmm-usb-disk",
   "default_ram_mb": 8192,
   "description": "Juniper vJunos Evolved (vEVO) virtual router. No netplex-held image yet - hardware defaults only, NOT live-boot-verified.",
   "disk_bus": "ide",

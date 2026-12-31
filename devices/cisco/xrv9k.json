@@ -16,6 +16,7 @@
   "console_spare_ports": 3,
   "cpu": 4,
   "cpu_model": "host",
+  "day0_channel": "iosxr-config-iso",
   "default_ram_mb": 16384,
   "disk_bus": "virtio",
   "emulator": "qemu",
