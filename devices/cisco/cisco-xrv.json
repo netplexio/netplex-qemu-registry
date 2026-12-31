@@ -12,6 +12,7 @@
   "console": "telnet",
   "console_init": "\r\n",
   "cpu": 1,
+  "day0_channel": "iosxr-config-iso",
   "default_ram_mb": 3072,
   "description": "Cisco XRv (IOS-XR) - needs 3 GB+ RAM.",
   "disk_bus": "ide",
