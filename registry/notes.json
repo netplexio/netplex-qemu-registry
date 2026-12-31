@@ -89,19 +89,6 @@
 },
 "tested": ""
 },
-"asa": {
-"reasons": {
-"emulator": "Same as the common EVE-NG/GNS3 setting for this device.",
-"min_ram_mb": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": "Cisco ASA (legacy; ASAv is in the main list as cisco-asav)"
-},
-"asa-915": {
-"reasons": {
-"kvm": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": "Settings follow the common EVE-NG/GNS3 setup for this device and were checked in netplex."
-},
 "asav": {
 "reasons": {
 "day0_channel": "How netplex hands this device its start-up configuration (a config disk or CD the device reads itself).",
@@ -280,13 +267,6 @@
 },
 "tested": ""
 },
-"cisco-xrv": {
-"reasons": {
-"config_dialect": "Vendor default.",
-"nic": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": ""
-},
 "clavister-netshield": {
 "reasons": {
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
@@ -328,19 +308,6 @@
 "emulator": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": ""
-},
-"cumulus-linux": {
-"reasons": {
-"nic": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": ""
-},
-"cumulus-vx": {
-"reasons": {
-"emulator": "Same as the common EVE-NG/GNS3 setting for this device.",
-"nic": "Same as the common EVE-NG/GNS3 setting for this device."
-},
-"tested": "── Cumulus Linux ────────────────────────────────────────────────────────────"
 },
 "cumulus-vx-5": {
 "reasons": {
@@ -690,10 +657,6 @@
 },
 "tested": "── pfSense ──────────────────────────────────────────────────────────────────"
 },
-"pfsense-2.3.3": {
-"reasons": {},
-"tested": "Settings were checked by booting this device in netplex."
-},
 "rsaam": {
 "reasons": {
 "emulator": "Same as the common EVE-NG/GNS3 setting for this device."
@@ -743,10 +706,6 @@
 "vendor": "Same as the common EVE-NG/GNS3 setting for this device."
 },
 "tested": ""
-},
-"titanium": {
-"reasons": {},
-"tested": "Settings were checked by booting this device in netplex."
 },
 "tpgen-adventerprisek9": {
 "reasons": {
