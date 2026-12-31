@@ -309,6 +309,19 @@
 },
 "tested": ""
 },
+"cumulus-linux": {
+"reasons": {
+"nic": "Same as the common EVE-NG/GNS3 setting for this device."
+},
+"tested": ""
+},
+"cumulus-vx": {
+"reasons": {
+"emulator": "Same as the common EVE-NG/GNS3 setting for this device.",
+"nic": "Same as the common EVE-NG/GNS3 setting for this device."
+},
+"tested": "── Cumulus Linux ────────────────────────────────────────────────────────────"
+},
 "cumulus-vx-5": {
 "reasons": {
 "console": "Cumulus Linux 5 writes its boot and its login to the serial console; the login opens about 6 minutes after start.",
